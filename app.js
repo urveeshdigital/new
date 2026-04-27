@@ -1,1 +1,1 @@
-console.log("Hello CI/CD Pipeline!");
+throw new Error("Something broke ❌");
